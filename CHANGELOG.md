@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.6.1](https://github.com/Garcia-Ventures/oxc-config/compare/oxc-config-v1.6.0...oxc-config-v1.6.1) (2026-12-01)
+
+
+### Build System
+
+* **deps-dev:** bump lint-staged from 17.6.1 to 17.6.2 ([#21](https://github.com/Garcia-Ventures/oxc-config/issues/21)) ([0e2b55b](https://github.com/Garcia-Ventures/oxc-config/commit/0e2b55b22af8e499742b28fe428f0c52bcb0abd4))
+* **deps-dev:** bump oxfmt from 0.79.0 to 0.80.0 ([#22](https://github.com/Garcia-Ventures/oxc-config/issues/22)) ([fb529fa](https://github.com/Garcia-Ventures/oxc-config/commit/fb529fa00804f3272afbd436fc1e9117596fef5d))
+* **deps-dev:** bump oxlint from 1.94.0 to 1.95.0 ([#23](https://github.com/Garcia-Ventures/oxc-config/issues/23)) ([316c4f9](https://github.com/Garcia-Ventures/oxc-config/commit/316c4f99bff2873131f8d8ba11cdd0b45b342ceb))
+* **deps-dev:** bump oxlint-tsgolint from 7.0.2007 to 7.0.2009 ([#24](https://github.com/Garcia-Ventures/oxc-config/issues/24)) ([33de805](https://github.com/Garcia-Ventures/oxc-config/commit/33de805204658b5046166036e5122de367775531))
+
 ## [1.6.0](https://github.com/Garcia-Ventures/oxc-config/compare/oxc-config-v1.5.0...oxc-config-v1.6.0) (2026-11-22)
 
 
