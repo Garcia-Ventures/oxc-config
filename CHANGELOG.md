@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.6.2](https://github.com/Garcia-Ventures/oxc-config/compare/oxc-config-v1.6.1...oxc-config-v1.6.2) (2026-12-01)
+
+
+### Continuous Integration
+
+* remove macos from cross-platform matrix ([ad545e3](https://github.com/Garcia-Ventures/oxc-config/commit/ad545e3fcaa4e92001cdaf0921d91e533d7e5584))
+
 ## [1.6.1](https://github.com/Garcia-Ventures/oxc-config/compare/oxc-config-v1.6.0...oxc-config-v1.6.1) (2026-12-01)
 
 
